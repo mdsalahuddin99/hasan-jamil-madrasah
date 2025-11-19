@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///F:/my%20project/hasan-jamil-madrasah-main/hasan-jamil-madrasah-main/app/loading.tsx"],"sourcesContent":["\nexport default function Loading() {\n    return (\n        <div className=\"py-6 text-center font-english\">Loading ...</div>\n    )\n}\n"],"names":[],"mappings":";;;;;;AACe,SAAS;IACpB,qBACI,8OAAC;QAAI,WAAU;kBAAgC;;;;;;AAEvD","debugId":null}}]
+}

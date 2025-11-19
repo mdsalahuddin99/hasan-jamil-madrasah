@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///F:/my%20project/hasan-jamil-madrasah-main/hasan-jamil-madrasah-main/components/animation/ZoomIn.tsx"],"sourcesContent":["\"use client\";\n\nimport { motion } from \"framer-motion\";\nimport { ReactNode } from \"react\";\n\nexport default function ZoomIn({ className, children }: { className?: string; children: ReactNode }) {\n    return (\n        <motion.div\n            className={className}\n            initial={{ opacity: 0, scale: 0.5 }}\n            whileInView={{ opacity: 1, scale: 1 }}\n            viewport={{ once: false, amount: 0.2 }}\n            transition={{ type: \"spring\", stiffness: 100, damping: 20 }}\n        >\n            {children}\n        </motion.div>\n    )\n}\n"],"names":[],"mappings":";;;;;AAEA;AAFA;;;AAKe,SAAS,OAAO,EAAE,SAAS,EAAE,QAAQ,EAA+C;IAC/F,qBACI,6LAAC,uMAAM,CAAC,GAAG;QACP,WAAW;QACX,SAAS;YAAE,SAAS;YAAG,OAAO;QAAI;QAClC,aAAa;YAAE,SAAS;YAAG,OAAO;QAAE;QACpC,UAAU;YAAE,MAAM;YAAO,QAAQ;QAAI;QACrC,YAAY;YAAE,MAAM;YAAU,WAAW;YAAK,SAAS;QAAG;kBAEzD;;;;;;AAGb;KAZwB","debugId":null}}]
+}
